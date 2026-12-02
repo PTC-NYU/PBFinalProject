@@ -5,15 +5,6 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/PTC/PTCScenes/PTCOpeningVN.unity
-    guid: b88acb548919bbe41a9ad4e45fdfe19c
-  - enabled: 1
-    path: Assets/PTC/PTCScenes/PTCsegueOpening.unity
-    guid: 5c1820aef1141b14da5be8b454d836f3
   - enabled: 1
     path: Assets/BZ/FirstFloor.unity
     guid: 5992ce3331e161d4d90c04881b93d62f

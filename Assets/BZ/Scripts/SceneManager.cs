@@ -4,9 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class floorManager : MonoBehaviour
 {
-    //string nextScene;
+    string nextScene;
     public string currentScene;
-    public SceneTransition transition;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,10 +15,10 @@ public class floorManager : MonoBehaviour
 
     public void LoadSceneUpstairs()
     {
-            transition.ChangeScene("Upstairs");
+            SceneManager.LoadScene("Upstairs");
     }
     public void LoadSceneDownstairs()
     {
-        transition.ChangeScene("FirstFloor");
+        SceneManager.LoadScene("FirstFloor");
     }
 }
