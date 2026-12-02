@@ -99,6 +99,119 @@ Vika opens her mouth to yell before quickly shutting it.
 Eva: Oooh, so you’re telling me little Ruby could still be roaming around in this mansion? Maybe we’ll bump into her!
 
 <<portrait PortraitHandler Vika angryClosed>>
-Vika: If it was that easy to find her, she wouldn’t be missing for a decade now wouldn’t she?
+Vika: There’s no way in hell she’s still here. Besides—
 
+
+<<portrait PortraitHandler Yvette happy>>
+Yvette: Maybe we’ll find her tonight Eva!
+Yvette: I can see it now. . . our 10 million subscriber special closing a decade old mystery! 
+
+
+<<portrait PortraitHandler Vika angry>>
+Vika: You can’t just go running around looking for dead people for content! 
+
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Who said anything about dead people?
+
+
+<<portrait PortraitHandler Vika angry>>
+Vika: It’s been over a DECADE, there’s ZERO CHANCE SHE—!
+
+
+<<portrait PortraitHandler Eva happy>>
+Eva: HA HA! Well there you have it folks! 
+Eva: Sounds like we’ve got 24 hours to survive and uncover this mystery! 
+
+
+<<portrait PortraitHandler Yvette happy>>
+Yvette: And if we don’t upload next week, you can guess why~ 
+
+
+I press a side button and the camera clicks off.
+
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Cut. 
+
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: Whew! Ugh, is it just me or is the lighting in here incredibly terrible? 
+Eva: Yvette, did my hair look okay? 
+
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: You looked fine. 
+
+
+<<portrait PortraitHandler Eva annoyed>>
+Eva: Fine as in okay or fine as in ok?
+
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Eva. You looked fine. 
+
+
+<<portrait PortraitHandler Eva happy>>
+Eva: What a relief!
+Eva: Oh! About the lighting thing, I’m sure Erin can fix that in post right? 
+
+
+Erin: Yeah, I-I can—
+
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Great. And Yvette! 
+
+
+I look down at the camera to check that the footage saved. 
+
+
+Eva: You’ll record a segment tonight right? 
+Eva: Make sure to get some extra close ups during the ghost hunt but try not to look too terrified, I’m worried we’ll get a repeat of the last time one of us made a stupid face. 
+
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: No need to worry, I’ve had that in mind for the past six months. 
+Yvette: I hope you’ve been doing the same, right Vika? 
+
+
+Yvette turns to the girl that’s been scrolling on her phone. 
+
+<<portrait PortraitHandler Vika neutral>>
+Vika: Mhm yeah whatever you say Eva. . .
+
+
+Yvette rolls her eyes. 
+
+<<portrait PortraitHandler Eva happy>>
+Eva: It’s fine Yvette, it’s not like Vika has to worry about what people say about her on social media anyways. 
+
+
+Erin: All footage is secure. I’ll review it tonight. 
+
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Mhm
+
+
+<<portrait PortraitHandler Vika annoyed>>
+Vika: Can I go up to my room yet? 
+
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Same, I’m exhausted.
+
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: We’ve barely started but sure, just make sure you’re awake for tonight.
+Eva: We need to record some nighttime scares. 
+
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: I’m aware. 
+
+<<scene SceneTransition PTCsegueOpening>>
+// Scene ends here
 ===
+
