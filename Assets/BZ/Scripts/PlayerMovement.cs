@@ -10,6 +10,7 @@ public class PlayerMovement : MonoBehaviour
 
     public bool hasCamera = false;
     bool canPickUp = false;
+    bool isTalking = false;
     GameObject camera;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -29,6 +30,11 @@ public class PlayerMovement : MonoBehaviour
             Debug.Log("!!!");
             Destroy(camera);
         }
+
+        if (Keyboard.current.xKey.wasPressedThisFrame && isTalking)
+        {
+            Debug.Log("VN SCENE");
+        }
     }
 
     public void Move(InputAction.CallbackContext context)
@@ -42,6 +48,17 @@ public class PlayerMovement : MonoBehaviour
         {
             canPickUp = true;
             camera = other.gameObject;
+        }
+        
+        if (other.CompareTag("Character"))
+        {
+            Debug.Log(other.name);
+            isTalking = true;
+        }
+
+        if (other.CompareTag("Stairs"))
+        {
+            
         }
     }
 
