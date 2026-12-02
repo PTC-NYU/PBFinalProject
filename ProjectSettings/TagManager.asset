@@ -4,8 +4,9 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Camera
   - Pickup
+  - Character
+  - Stairs
   layers:
   - Default
   - TransparentFX
