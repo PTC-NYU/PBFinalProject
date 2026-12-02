@@ -13,9 +13,11 @@ public class PlayerMovement : MonoBehaviour
     bool isTalking = false;
     GameObject camera;
     
+    public floorManager floorManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        floorManager = GetComponent<floorManager>();
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -58,7 +60,14 @@ public class PlayerMovement : MonoBehaviour
 
         if (other.CompareTag("Stairs"))
         {
-            
+            if (floorManager.currentScene == "FirstFloor")
+            {
+                floorManager.LoadSceneUpstairs();
+            }
+            if (floorManager.currentScene == "Upstairs")
+            {
+                floorManager.LoadSceneDownstairs();
+            }
         }
     }
 

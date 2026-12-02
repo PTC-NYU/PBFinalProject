@@ -1,18 +1,24 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-public class SceneManager : MonoBehaviour
+public class floorManager : MonoBehaviour
 {
     string nextScene;
-    bool changingScene = false;
+    public string currentScene;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Scene currentScene = SceneManager.GetActiveScene();
+        currentScene = SceneManager.GetActiveScene().name;
     }
 
-    public void OnTriggerEnter2D(Collider2D other)
+    public void LoadSceneUpstairs()
     {
-        SceneManager.LoadScene(nextScene);
+            SceneManager.LoadScene("Upstairs");
+    }
+    public void LoadSceneDownstairs()
+    {
+        SceneManager.LoadScene("FirstFloor");
     }
 }
