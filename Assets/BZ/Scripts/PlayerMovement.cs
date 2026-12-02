@@ -10,11 +10,14 @@ public class PlayerMovement : MonoBehaviour
 
     public bool hasCamera = false;
     bool canPickUp = false;
+    bool isTalking = false;
     GameObject camera;
     
+    public floorManager floorManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        floorManager = GetComponent<floorManager>();
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -29,6 +32,11 @@ public class PlayerMovement : MonoBehaviour
             Debug.Log("!!!");
             Destroy(camera);
         }
+
+        if (Keyboard.current.xKey.wasPressedThisFrame && isTalking)
+        {
+            Debug.Log("VN SCENE");
+        }
     }
 
     public void Move(InputAction.CallbackContext context)
@@ -42,6 +50,24 @@ public class PlayerMovement : MonoBehaviour
         {
             canPickUp = true;
             camera = other.gameObject;
+        }
+        
+        if (other.CompareTag("Character"))
+        {
+            Debug.Log(other.name);
+            isTalking = true;
+        }
+
+        if (other.CompareTag("Stairs"))
+        {
+            if (floorManager.currentScene == "FirstFloor")
+            {
+                floorManager.LoadSceneUpstairs();
+            }
+            if (floorManager.currentScene == "Upstairs")
+            {
+                floorManager.LoadSceneDownstairs();
+            }
         }
     }
 
