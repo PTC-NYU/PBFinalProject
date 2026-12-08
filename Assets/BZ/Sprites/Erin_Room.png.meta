@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: 8072ebef1592d4c43a321a57f98c116f
+guid: 9e5391482ce4d7241b34554afdb98433
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1952617408648530408
-    second: Spirit_A4_Sketch_LH_0
+      213: -2898804900558795224
+    second: Erin_Room_0
+  - first:
+      213: 1622070631602396162
+    second: Erin_Room_1
+  - first:
+      213: 2756272945895672457
+    second: Erin_Room_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,23 +119,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Spirit_A4_Sketch_LH_0
+      name: Erin_Room_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1654
-        height: 2339
+        width: 1420
+        height: 920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e94db01037191b10800000000000000
-      internalID: 1952617408648530408
+      spriteID: 82e080d2d4065c7d0800000000000000
+      internalID: -2898804900558795224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Erin_Room_1
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 0
+        width: 1420
+        height: 920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c114535a0c28610800000000000000
+      internalID: 1622070631602396162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Erin_Room_2
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 0
+        width: 1420
+        height: 920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a812414af304620800000000000000
+      internalID: 2756272945895672457
       vertices: []
       indices: 
       edges: []
@@ -138,7 +188,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +196,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":1420.0,"y":920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Spirit_A4_Sketch_LH_0: 1952617408648530408
+      Erin_Room_0: -2898804900558795224
+      Erin_Room_1: 1622070631602396162
+      Erin_Room_2: 2756272945895672457
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

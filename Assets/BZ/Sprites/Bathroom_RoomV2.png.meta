@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 84f992df00692904eae8d364f630faec
+guid: e3856ed63d0414a4da352ed7f1885d01
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4327804525479894995
-    second: capy1_0
+      213: -6178217083282974776
+    second: Bathroom_RoomV2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,23 +113,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: capy1_0
+      name: Bathroom_RoomV2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 651
-        height: 542
+        width: 1420
+        height: 1044
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3df9e8649437f0c30800000000000000
-      internalID: 4327804525479894995
+      spriteID: 8c71baddb40924aa0800000000000000
+      internalID: -6178217083282974776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bathroom_RoomV2_1
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 0
+        width: 1420
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c58d09841f742249a36a5d9db3f4b2b
+      internalID: 1289615105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bathroom_RoomV2_2
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 0
+        width: 1420
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90fbfcbd9d45a74e8b9c4551e079f83
+      internalID: -2073265156
       vertices: []
       indices: 
       edges: []
@@ -138,7 +182,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5d290a5cde318214e85395a9a7615c45
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +190,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":1420.0,"y":1044.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      capy1_0: 4327804525479894995
+      Bathroom_RoomV2_0: -6178217083282974776
+      Bathroom_RoomV2_1: 1289615105
+      Bathroom_RoomV2_2: -2073265156
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
