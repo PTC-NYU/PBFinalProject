@@ -1,6 +1,8 @@
 ﻿title: Opening
 ---
-<<portrait PortraitHandler Erin blank>>
+<<portrait PortraitHandler Eva blank>>
+<<portrait PortraitHandler Yvette blank>>
+<<portrait PortraitHandler Vika blank>>
 ???: Did you turn it on?
 ???: Just a second . . .
 ???: We don’t have all day, we need to make use of every second we still have access to this place.
@@ -10,7 +12,7 @@
 ???: Got it! Rolling in three . . . two . . .
 ???: . . . one!!!
 
-
+<<SetBg BackgroundManager HallMain>>
 <<portrait PortraitHandler Eva happy>>
 Eva: HEY HEY HEY EVERYONE! Welcome back to ForEva+! 
 Eva: Today we’re switching things up a little! 
@@ -50,7 +52,7 @@ Eva: By sunrise, they’ve disappeared!
 Eva: So, obviously, it’s been abandoned for years! Nobody inside, nobody outside! Untillll today! 
 
 
-<<portrait PortraitHandler Vika angryClosed>>
+<<portrait PortraitHandler Vika annoyed>>
 Vika: . . .
 <<portrait PortraitHandler Vika angry>>
 Vika: Did you fall for some shitty reddit hoax again!? There’s no way that’s true. 
@@ -63,7 +65,7 @@ Yvette grabs a piece of paper out of her back pocket and shows it to the camera.
 Yvette: This is a newspaper from a decade ago, it says a girl named Ruby went missing  the day she moved in. 
 
 
-<<portrait PortraitHandler Vika angryClosed>>
+<<portrait PortraitHandler Vika annoyed>>
 Vika: Let me see that. . .
 <<portrait PortraitHandler Vika angry>>
 Vika: THIS IS FROM TEN YEARS AGO!
@@ -71,6 +73,7 @@ Vika: THIS IS FROM TEN YEARS AGO!
 
 <<portrait PortraitHandler Yvette neutral>>
 Yvette: Yes that is what I said.
+<<portrait PortraitHandler Yvette happy>>
 Yvette: Wait—do you not know what decade means?
 
 
@@ -98,7 +101,7 @@ Vika opens her mouth to yell before quickly shutting it.
 <<portrait PortraitHandler Eva happy>>
 Eva: Oooh, so you’re telling me little Ruby could still be roaming around in this mansion? Maybe we’ll bump into her!
 
-<<portrait PortraitHandler Vika angryClosed>>
+<<portrait PortraitHandler Vika annoyed>>
 Vika: There’s no way in hell she’s still here. Besides—
 
 
@@ -156,17 +159,17 @@ Yvette: Eva. You looked fine.
 Eva: What a relief!
 Eva: Oh! About the lighting thing, I’m sure Erin can fix that in post right? 
 
-
+<<portrait PortraitHandler Erin happy>>
 Erin: Yeah, I-I can—
 
 
 <<portrait PortraitHandler Eva happy>>
 Eva: Great. And Yvette! 
 
-
+<<portrait PortraitHandler Erin annoyed>>
 I look down at the camera to check that the footage saved. 
 
-
+<<portrait PortraitHandler Eva happy>>
 Eva: You’ll record a segment tonight right? 
 Eva: Make sure to get some extra close ups during the ghost hunt but try not to look too terrified, I’m worried we’ll get a repeat of the last time one of us made a stupid face. 
 

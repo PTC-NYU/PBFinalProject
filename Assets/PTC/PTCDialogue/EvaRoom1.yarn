@@ -1,0 +1,413 @@
+﻿title: EvaRoom1
+---
+<<SetBg BackgroundManager Bed2>>
+<<portrait PortraitHandler Erin neutral>>
+
+At least the room’s lights still work. Plus, there’s a window and the bed isn’t too hard.
+My stuff’s already in the corner, I had brought it along with everyone else’s stuff upstairs first thing when we arrived.
+It was the least I could do while Vika was parking the car. 
+
+
+There’s a bit of a dusty smell. 
+I bet Yvette is sneezing over it. 
+Eva probably has her humidifier running already. 
+
+
+I take a seat on the bed and look down at the camera in my lap. 
+
+
+Erin: Time to get to work. 
+
+
+I pull out my laptop and plug in the camera, watching the footage load onto the screen.
+The camera itself is pretty nice, you can view the footage on hand without uploading it, but I still need to edit it somehow.
+
+
+As I work, several minutes begin to pass without my knowledge. 
+
+
+Until I’m broken out of my spell by a knock on the door. 
+
+
+Erin: Come in. 
+
+<<enter PortraitHandler Yvette right neutral>>
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Hey Erin.
+
+
+<<portrait PortraitHandler Erin happy>>
+Erin: Oh, Yvette. Is-
+
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: It’s nothing, I just need to borrow the camera. 
+
+
+She reaches her hand out to me expectantly. 
+
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Oh, yeah you can take it. The footage is all uploaded already. 
+
+
+Yvette nods and grabs the camera off my bed. 
+
+
+Erin: Um, what’s your plan for your segment?
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Since when do you care about my segment?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+
+Erin: Just get it back to me tonight so I can record the ghost hunt. 
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: You don’t have to remind me. 
+Yvette: I know Eva’s schedule.
+
+
+Of course you do. 
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Sorry. 
+
+Yvette leaves with the camera. 
+<<exit PortraitHandler Yvette right >>
+
+I fall backwards onto the bed. 
+I stare at the ceiling for a while. 
+It's a nice ceiling.
+There aren't any suspicious stains, and im about 60% sure the light won't fall on my head as I sleep tonight. 
+Which is still a positive.
+Reassuring. 
+
+. . .
+
+I wonder if the other rooms are this nice. 
+Eva probably got the biggest one. 
+I guess it doesn't really matter. 
+There's still some editing to be done.
+
+Erin: Ugh.
+
+Time to work. 
+
+. . .
+
+Downstairs could be cool though.
+<<SetBg BackgroundManager Dining>>
+<<portrait PortraitHandler Eva neutral>>
+Eva: Oh! Erin, there you are.
+
+Eva looks up at me from her phone.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Hm?
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Perfect timing. I was just about to come find you.
+
+Eva: Have you finished going through the footage yet?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Not all of it. Yvette's using the camera right now.
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: Oh, right. Her segment.
+
+Eva: Well, don't forget to get everything backed up before we leave tomorrow.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I won't.
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Great!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: Are you still working?
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: Hm? Oh, just looking at some of our older uploads.
+
+Eva: I was thinking we could do something special for ten million.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Like what?
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Well, a compilation would be nice. Something about how far we've come.
+
+Eva: You know, the usual sentimental stuff.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Oh.
+
+<<portrait PortraitHandler Erin happy>>
+Erin: That'd be nice.
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: You think so?
+
+<<portrait PortraitHandler Erin happy>>
+Erin: Yeah.
+
+Erin: I still have most of the old footage on my computer.
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Really? That's great!
+
+Eva: I knew there was a reason we never threw anything away.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: We should probably start with the first video that really took off.
+
+Eva: I don't think anyone wants to sit through our old Minecraft videos.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: I liked those.
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Haha, well, I guess someone with bad taste had to!
+
+Eva laughs to herself.
+
+<<portrait PortraitHandler Erin annoyed>>
+I remember staying up until three in the morning just to finish editing one of those videos.
+
+We were all still in school then.
+
+I was so tired the next day that I fell asleep during a test.
+
+Vika wouldn't stop worrying over me for a week after. 
+She texted me every night telling me to get to bed. 
+
+Eva laughed in the same tone as she is now. 
+
+I don't even think Yvette noticed.
+
+I can't really remember what the video was about anymore.
+
+Eva's right though,
+
+it probably wasn't very good.
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: Oh, speaking of which, can you find that old intro we used?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: The one with the spinning text?
+
+<<portrait PortraitHandler Eva happy>>
+Eva: Yes! That one!
+
+Eva: I thought it'd be funny to recreate it.
+
+<<portrait PortraitHandler Erin happy>>
+Erin: I think I still have the project file somewhere.
+
+<<portrait PortraitHandler Eva happy>>
+Eva: You're a lifesaver!
+
+Eva checks the time on her phone.
+
+<<portrait PortraitHandler Eva neutral>>
+Eva: Anyway, I should probably head up.
+
+Eva: I've still got a few things to take care of tonight.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Alright.
+
+<<exit PortraitHandler Eva left >>
+
+It's strange.
+
+I spend so much time thinking about the old days that I'd almost forgotten Eva could remember them too.
+
+I wonder if she misses them.
+
+I guess she wouldn't have any reason to.
+
+ForEva+ is doing better than ever, after all.
+
+I should probably be happy about that.
+
+<<enter PortraitHandler Yvette right annoyed>>
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Ugh.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Oh, hey.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Hey.
+
+Yvette: Have you seen my makeup bag?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: The black one?
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Yes, the black one.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I think you left it near the entrance.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Seriously?
+
+Yvette looks toward the front door.
+
+She spots the bag sitting on a small table.
+
+<<portrait PortraitHandler Yvette happy>>
+Yvette: Oh! There it is!
+
+She picks it up.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I thought you were filming.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: I was.
+
+Yvette: I went to fix my makeup and realized I didn't have any of it.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Ah.
+
+Shouldn't that be the first thing you look for before getting a camera?
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: You'd think Eva would at least make sure this place had decent lighting.
+
+Yvette: I swear, I looked like I hadn't slept in a week.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I think that's what we're supposed to look like. Horror vid.
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Well, I'd rather look alive, thanks.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Fair enough.
+
+Yvette sits down at a chair and takes out her phone.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Ughhhh. I really don't feel like doing anything else tonight.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Tired?
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Obviously.
+
+Yvette: We've been running around since this morning.
+
+Yvette: My feet are killing me, and I still have to get up early tomorrow.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: You should get some sleep, then.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: I wish.
+
+Yvette: Eva's going to have a fit if I don't finish everything.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Probably.
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: God, why does she care so much?
+
+Yvette: We're almost at ten million subscribers. It's not like one bad video is going to ruin everything.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I think she's just excited.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: You're always saying stuff like that.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Like what?
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Never mind.
+
+Yvette: Anyway, how's the editing going?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Fine.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Good.
+
+Yvette: Make sure you don't leave in that part where I tripped on the stairs.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I thought it was funny.
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Erin.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I'll cut it.
+
+<<portrait PortraitHandler Yvette happy>>
+Yvette: Thanks!
+
+Yvette yawns.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: . . .
+
+Yvette: You know what? I'm just going to bed.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: What about your segment? Don't forget to set an alarm for the ghost hunt atleast.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: I already planned on doing that. And I'll deal with my segment in the morning.
+
+Yvette: I don't think I can stand looking at myself anymore tonight.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: That's a first.
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: What was that?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Nothing.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Whatever.
+
+Yvette leaves with her bag.
+<<exit PortraitHandler Yvette right>>
+
+
+I should probably go back to my room.
+
+. . .
+
+I wonder where Vika went.
+
+She was pretty quiet after we finished recording.
+
+I hope she's doing alright.
+Maybe I'll check on her before the ghost hunt. 
+
+
+===

@@ -83,6 +83,11 @@ public class PlayerMovement : MonoBehaviour
                 floorManager.LoadSceneDownstairs();
             }
         }
+
+        if (other.CompareTag("Transport"))
+        {
+            floorManager.LoadScene(other.gameObject.name);
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
