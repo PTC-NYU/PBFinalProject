@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: 84f992df00692904eae8d364f630faec
+guid: 0e09ae1489c06894ca7b124eaf5beefa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4327804525479894995
-    second: capy1_0
+      213: -8672492875515090611
+    second: Cover_0
+  - first:
+      213: -440265216986585298
+    second: Cover_1
+  - first:
+      213: -3329797605877071084
+    second: Cover_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,23 +119,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: capy1_0
+      name: Cover_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 651
-        height: 542
+        width: 1360
+        height: 1044
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3df9e8649437f0c30800000000000000
-      internalID: 4327804525479894995
+      spriteID: d4921d5bdad15a780800000000000000
+      internalID: -8672492875515090611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cover_1
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 1360
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27ed862e1dd3e9f0800000000000000
+      internalID: -440265216986585298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cover_2
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 0
+        width: 1360
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41340cf28be2ac1d0800000000000000
+      internalID: -3329797605877071084
       vertices: []
       indices: 
       edges: []
@@ -138,7 +188,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 97ba77fb6c86cfd449eb347724c2965b
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +196,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":1360.0,"y":1044.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      capy1_0: 4327804525479894995
+      Cover_0: -8672492875515090611
+      Cover_1: -440265216986585298
+      Cover_2: -3329797605877071084
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

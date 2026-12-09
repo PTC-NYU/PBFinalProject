@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 219fe73b8e525184fbbd3edbcc5b5616
+guid: 2ea49759003523c4fb78973433c4868e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 498265809497372
-    second: w575_0
+      213: 5761739446743217010
+    second: Opening_RoomV2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,23 +113,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: w575_0
+      name: Opening_RoomV2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 575
-        height: 1027
+        width: 1420
+        height: 1044
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c1d249c8b25c10000800000000000000
-      internalID: 498265809497372
+      spriteID: 2733c73ff7fc5ff40800000000000000
+      internalID: 5761739446743217010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opening_RoomV2_1
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 0
+        width: 1420
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780e92299dd25424ebc3ec7ea3dae3ea
+      internalID: 1663730158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opening_RoomV2_2
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 0
+        width: 1420
+        height: 1044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ff5388f8e8b9941a64cc417576837a
+      internalID: -916605530
       vertices: []
       indices: 
       edges: []
@@ -138,7 +182,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 28841f36ebed2fc4d936beb4903d84ff
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +190,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":1420.0,"y":1044.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      w575_0: 498265809497372
+      Opening_RoomV2_0: 5761739446743217010
+      Opening_RoomV2_1: 1663730158
+      Opening_RoomV2_2: -916605530
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
