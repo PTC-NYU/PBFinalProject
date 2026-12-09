@@ -216,6 +216,117 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a0646bd5837668b43b90a9e8172ad86c, type: 3}
+--- !u!1 &1769750741
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1769750742}
+  - component: {fileID: 1769750745}
+  - component: {fileID: 1769750744}
+  - component: {fileID: 1769750743}
+  m_Layer: 5
+  m_Name: Grim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1769750742
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1769750741}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 4, y: 11.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5759819631394235565}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 400, y: 434}
+  m_SizeDelta: {x: 245.208, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1769750743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1769750741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 2227175552038852805, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1769750744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1769750741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f478c0c480865004ca45eb76e860b278, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VNCharacterPortrait
+  characterName: Grim
+  expressions:
+  - expressionName: neutral
+    sprite: {fileID: 8032273293007464082, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  - expressionName: happy
+    sprite: {fileID: 2825430197481824245, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  - expressionName: annoyed
+    sprite: {fileID: -5569411669229258950, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  - expressionName: angry
+    sprite: {fileID: 6544892062757403013, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  - expressionName: shock
+    sprite: {fileID: -8999667312573775585, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  - expressionName: blank
+    sprite: {fileID: 8995154407686431259, guid: 9d70d49313ac23f409d4b3d8e2790ae0, type: 3}
+  - expressionName: neuralO
+    sprite: {fileID: 2227175552038852805, guid: 1ca09b65939da554981ad19bff346d47, type: 3}
+  startingExpression: blank
+  startsVisible: 0
+  useAnimation: 1
+  backDist: 60
+  backScale: 0.9
+  animationSpeed: 8
+  targetX: 0
+--- !u!222 &1769750745
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1769750741}
+  m_CullTransparentMesh: 1
 --- !u!1 &2037634412
 GameObject:
   m_ObjectHideFlags: 0
@@ -1157,7 +1268,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -16, y: 421}
+  m_AnchoredPosition: {x: -78, y: 421}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4339315270040576197
@@ -1570,6 +1681,7 @@ RectTransform:
   m_Children:
   - {fileID: 4310512896899210667}
   - {fileID: 289350028164572424}
+  - {fileID: 1769750742}
   - {fileID: 3071859511561744924}
   - {fileID: 5224008564208110544}
   m_Father: {fileID: 7051052950848808344}
