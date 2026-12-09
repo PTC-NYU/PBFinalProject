@@ -20,6 +20,8 @@ public class VNCharacterPortrait : MonoBehaviour
     public List<Expressions> expressions = new List<Expressions>();
     public string startingExpression = "neutral";
 
+    [Header("State")]
+    public bool startsVisible = true;
     
     [Header("Animation")]
     public bool useAnimation = true; 
@@ -36,7 +38,39 @@ public class VNCharacterPortrait : MonoBehaviour
     private Vector3 ogSize;
     
     private bool isSpeaking = false;
-    
+    public float targetX;
+    bool isOnScreen = false;
+    bool isExiting = false;
+
+    public bool IsOnScreen
+    {
+        get { return isOnScreen; }
+    }
+
+    public bool DoneMoving
+    {
+        get
+        {
+            if (!useAnimation)
+            {
+                return true;
+            }
+
+            if (isExiting)
+            {
+                return false;
+            }
+
+            if (!isOnScreen)
+            {
+                return true;
+            }
+            
+            float distance = Mathf.Abs(characterRectTransform.anchoredPosition.x - targetX);
+            
+            return distance < 2f;
+        }
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -59,6 +93,12 @@ public class VNCharacterPortrait : MonoBehaviour
     {
         if (!useAnimation)
         {
+            transform.SetAsLastSibling();
+            return;
+        }
+
+        if (!isOnScreen && !isExiting)
+        {
             return;
         }
         
@@ -68,13 +108,13 @@ public class VNCharacterPortrait : MonoBehaviour
 
         if (isSpeaking)
         {
-            targetPos = ogPosition; 
+            targetPos = new Vector2(targetX, ogPosition.y); 
             targetSize = ogSize;
             targetColor = Color.white;
         }
         else
         {
-            targetPos = ogPosition + Vector2.down * backDist;
+            targetPos = new Vector2(targetX, ogPosition.y - backDist); 
             targetSize = ogSize * backScale;
             targetColor = Color.gray;
         }
@@ -84,8 +124,114 @@ public class VNCharacterPortrait : MonoBehaviour
         characterRectTransform.anchoredPosition = Vector2.Lerp(characterRectTransform.anchoredPosition, targetPos, t);
         characterRectTransform.localScale = Vector3.Lerp(characterRectTransform.localScale, targetSize, t);
         characterImage.color = Color.Lerp(characterImage.color, targetColor, t);
+
+        if (isExiting)
+        {
+            if (Mathf.Abs(characterRectTransform.anchoredPosition.x - targetX) < 2f)
+            {
+                isExiting = false;
+                characterImage.enabled = false;
+            }
+        }
     }
 
+    public void SetInitialVisible(bool visible, float exitDistance)
+    {
+        isOnScreen = visible;
+        isSpeaking = false;
+        isExiting = false;
+        
+        characterImage.enabled = visible;
+        
+        targetX = ogPosition.x;
+
+        if (!useAnimation)
+        {
+            characterImage.color = Color.white;
+            return;
+        }
+
+        characterImage.color = Color.gray;
+        characterRectTransform.localScale = ogSize * backScale;
+
+        if (!visible)
+        {
+            targetX = exitDistance;
+            
+            characterRectTransform.anchoredPosition = new Vector2(exitDistance, ogPosition.y - backDist);
+        }
+    }
+
+    public void SetScenePosition(float x, bool instant)
+    {
+        if (!useAnimation)
+        {
+            return;
+        }
+
+        targetX = x;
+
+        if (instant)
+        {
+            characterRectTransform.anchoredPosition = new Vector2(x, ogPosition.y - backDist);
+        }
+    }
+
+    public void EnterFrom(string side, float exitDistance)
+    {
+        
+        isOnScreen = true;
+        isExiting = false;
+        isSpeaking = false;
+        
+        characterImage.enabled = true;
+
+        if (!useAnimation)
+        {
+            characterImage.color = Color.white;
+            return;
+        }
+        
+        float startX = exitDistance;
+
+        if (side == "left")
+        {
+            startX = -exitDistance;
+        }
+
+        targetX = startX;
+        
+        characterRectTransform.anchoredPosition = new Vector2(startX, ogPosition.y - backDist);
+        
+        characterRectTransform.localScale = ogSize * backScale;
+
+        characterImage.color = Color.gray;
+    }
+
+    public void ExitTo(string side, float exitDistance)
+    {
+        isOnScreen = false;
+        isSpeaking = false;
+
+        if (!useAnimation)
+        {
+            characterImage.enabled = false;
+            return;
+        }
+        
+        isExiting = true;
+
+        if (side == "left")
+        {
+            targetX = -exitDistance;
+        }
+        else
+        {
+            targetX = exitDistance;
+        }
+        
+    }
+    
     public void SetSpeaking(bool speaking)
     {
         isSpeaking = speaking;

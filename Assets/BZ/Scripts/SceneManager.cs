@@ -21,4 +21,9 @@ public class floorManager : MonoBehaviour
     {
         SceneManager.LoadScene("FirstFloor");
     }
+
+    public void LoadScene(string sceneName)
+    {
+        SceneManager.LoadScene(sceneName);
+    }
 }
