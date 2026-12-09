@@ -409,5 +409,843 @@ She was pretty quiet after we finished recording.
 I hope she's doing alright.
 Maybe I'll check on her before the ghost hunt. 
 
+. . .
+
+Damn, I'm thirsty.
+
+I should get back to work.
+
+And get water.
+
+<<SetBg BackgroundManager Bed2>>
+
+Erin: Alright.
+
+I set the glass of water on the bedside table and take out my laptop. 
+The room feels colder than I remember.
+ 
+It's quiet.
+
+Really quiet.
+
+I suppose that's what happens when you're staying in a mansion in the middle of nowhere.
+
+. . .
+
+Somewhere outside the door I hear footsteps.
+
+Then voices.
+
+I can't make out what they're saying.
+
+It sounds like somebody's arguing.
+
+I can't tell who.
+
+I don't feel like finding out.
+
+A door shuts somewhere down the hall.
+
+And I'm left with,look at that, silence.
+
+Again.
+
+I close my eyes.
+
+I should nap before the ghost hunt. 
+A midnight recording session is always rough.
+
+At least I won't have to carry the camera around all morning.
+
+Maybe I can sleep in for once.
+
+. . .
+
+Slowly, I drift off to sleep. 
+
+???: AAAAAAAAAAAAHHHHHHH!!!
+
+<<portrait PortraitHandler Erin shock>>
+Erin: Huh—?!
+
+For a moment, I don't recognize where I am.
+
+The ceiling looks unfamiliar.
+
+There's a strange shape beside the window.
+
+<<portrait PortraitHandler Erin neutral>>
+Oh.
+
+<<portrait PortraitHandler Erin annoyed>>
+Right.
+
+The mansion.
+
+Erin: . . .
+
+Erin: What was that?
+
+Footsteps come from the hallway.
+
+
+???: SOMEONE! HELP!
+
+???: PLEASE!
+
+That's Yvette.
+
+I've heard her scream before.
+
+Usually there's a camera pointed at her.
+
+I climb out of bed, she's probably just recording something.
+Still, it's good to check. 
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Yvette?
+
+No answer.
+I should see what's going on.
+
+<<SetBg BackgroundManager HallUpper>>
+<<enter PortraitHandler Yvette right shock>>
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Yvette?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: E-Erin—
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: What's wrong?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: I—
+
+Yvette: I don't—
+
+Her eyes keep wandering toward the doorway.
+
+I follow her gaze.
+
+The lights are on in Eva's room.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: Where's Eva?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: She's—
+
+Yvette: In there.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+I take a step toward the room.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: Wait!
+
+Yvette grabs my arm.
+
+Yvette: Don't—
+
+She stops.
+
+Her hand is shaking.
+
+I don't think she's acting.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Yvette.
+
+Erin: What happened?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: I don't know!
+
+Yvette: I just came in and she was—
+
+<<portrait PortraitHandler Erin annoyed>>
+
+I look through the doorway.
+
+Eva is lying on the floor.
+
+Her body is positioned awkwardly, it's not that hard to tell she fell over.
+
+Her face is turned away from the doorway.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: Erin don't look!
+
+<<portrait PortraitHandler Erin shock>>
+Erin: . . .
+
+I walk closer.
+
+There's something wrong with the way she's lying.
+
+She's not moving.
+
+Not even a little.
+
+Erin: Eva?
+
+No response.
+
+I kneel beside her.
+
+Erin: Hey.
+
+I reach out and touch her shoulder.
+
+Nothing.
+
+Erin: . . .
+
+My fingers move to her neck.
+
+I wait.
+
+And wait.
+
+I've sat through bio enough to know there should be something here.
+
+A pulse.
+
+Anything.
+
+. . .
+
+There isn't.
+
+<<portrait PortraitHandler Erin shock>>
+Erin: . . .
+
+Erin: Yvette.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: What?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Did you call an ambulance?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: N-No, I—
+
+Yvette: I didn't—
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Get your phone.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: Okay!
+
+Yvette fumbles with her phone.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+Yvette: There's no signal.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Try again.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: I AM!
+
+I take out my own phone.
+
+No signal.
+
+Of course.
+
+I should've checked that before we even came here.
+
+Footsteps approach from the hallway.
+
+<<enter PortraitHandler Vika left neutral>>
+
+<<portrait PortraitHandler Vika neutral>>
+Vika: What's going on?
+
+Vika: I heard someone screaming.
+
+Vika stops in front of the doorway.
+
+She looks to the floor.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+Vika: What the fuck?!?
+
+She doesn't move.
+
+For a few seconds none of us say anything.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: What's she doing down there?!
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: I DON'T KNOW!
+
+Yvette: I found her like that!
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+Vika: What?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: She's not responding.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: What do you mean she's not responding?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I can't find a pulse.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+Vika: No.
+
+Vika: No, that can't—
+
+Vika takes a step forward.
+
+Then stops.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: Are you sure?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+I don't want to answer that.
+
+It feels awful.
+
+Saying something like that out loud.
+
+It's like, if I say it, then that's it. 
+
+I make it reality.
+
+Erin: We need help.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: There's no reception!
+
+<<portrait PortraitHandler Vika shock>>
+Vika: Then we need to get out of here!
+
+Vika: We can drive somewhere! There's got to be a hospital or—
+
+Vika stops.
+
+Her breathing sounds uneven.
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+Vika: We can't just leave her here.
+
+<<portrait PortraitHandler Erin neutral>>
+???: Aw... This is depressing.
+
+The voice comes from behind us.
+
+Someone unfamiliar stands there.
+
+<<enter PortraitHandler Grim right neutralO>>
+<<portrait PortraitHandler Grim neutralO>>
+???: I was hoping you'd be a little more accusatory than this.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: . . .
+
+Who is that?
+
+I'm pretty sure he wasn't there a moment ago.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: W-WHO ARE YOU?!
+
+<<portrait PortraitHandler Grim shock>>
+???: Oh! There we go!
+
+<<portrait PortraitHandler Grim happy>>
+???: Now THAT'S a reaction!
+
+<<portrait PortraitHandler Vika angry>>
+
+Vika: HOW DID YOU GET IN HERE?!
+
+<<portrait PortraitHandler Grim neutral>>
+???: Ah, excellent question!
+
+???: Unfortunately, I'm not at liberty to disclose that information.
+
+???: Company policy. You understand.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: Company?
+
+<<portrait PortraitHandler Grim happy>>
+???: Oops!
+
+???: Getting a little ahead of myself, aren't I?
+
+???: My apologies. It's been a while since I've had to introduce myself to anyone.
+
+???: Usually, they just know.
+
+The stranger straightens his posture.
+
+<<portrait PortraitHandler Grim neutral>>
+???: Ahem.
+
+???: Greetings, valued customers.
+
+Grim: My name is Grim, and I'll be your assigned Reaper for this evening.
+
+Grim: It's an absolute pleasure to make your acquaintance.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: Reaper?
+
+<<portrait PortraitHandler Grim happy>>
+Grim: Yes! As in, Grim Reaper!
+
+Grim: You definitely know what I'm talking about. 
+
+Grim: But, technically, my official title is Soul Collection Representative.
+
+Grim: The old title got phased out a few centuries ago.
+
+Grim: Something about—
+
+<<portrait PortraitHandler Vika angry>>
+Vika: IS THIS SOME KIND OF JOKE?!
+
+<<portrait PortraitHandler Grim angry>>
+Grim: Oh, I WISH!
+
+Grim: Do you have any idea how much energy it takes being responsible for the deceased?
+
+Grim: It's awful! Terrible benefits, no paid overtime, and my supervisor hasn't approved a vacation request in—
+
+<<portrait PortraitHandler Vika angry>>
+Vika: I DON'T GIVE A SHIT ABOUT YOUR JOB!
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: . . .
+
+Grim: Wow.
+
+Grim: You really are the angry one. 
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+I look at the stranger, 'Grim'.
+
+Then at Eva.
+
+Then at Grim again.
+
+This is a very strange time to be talking about employment benefits.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Sorry, but . . .
+
+Erin: Are you saying Eva's dead?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Yes, that exactly.
+
+Grim: That would be why I'm here.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: Rather unfortunate, isn't it?
+
+Grim: Young, successful, nine-point-six million subscribers . . .
+
+Grim: You'd think she had her whole life ahead of her!
+
+<<portrait PortraitHandler Vika shock>>
+Vika: Stop talking about her like that!
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: Hm?
+
+<<portrait PortraitHandler Vika angry>>
+Vika: LIKE SHE'S SOME KIND OF—
+
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: Oh, yeah.
+
+Grim: People can be rather sensitive about this sort of thing.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: If you're really the Grim Reaper, can you help her?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Help her?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Bring her back.
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: Well, that's certainly a demand.
+
+Grim: You can't just go around resurrecting people.
+
+Grim: There are rules! Regulations! Entire departments dedicated to making sure the dead STAY dead!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Oh.
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: Besides, if I started bringing people back for free, I'd be out of a job.
+
+Grim: And everyone knows how shitty the job market is these days.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: Then what do you WANT?!
+
+Yvette: Why are you even HERE?!
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: . . .
+
+Grim: Well.
+
+Grim: Since you asked so nicely!
+
+Grim: The truth is . . .
+
+Grim: I'm bored.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: Bored?
+
+<<portrait PortraitHandler Grim angry>>
+Grim: BORED!
+
+Grim: Absolutely, mind-numbingly, catastrophically BORED!
+
+Grim: Do you know what I do all day?
+
+Grim: I collect souls!
+
+Grim: Every day! Every night! For centuries!
+
+Grim: It's all very repetitive.
+
+Grim: Someone dies, I show up, they complain, I collect, I file a report, and then I do it all over again!
+
+Grim: There's no excitement! No variety! No room for creative expression!
+
+<<portrait PortraitHandler Vika angry>>
+Vika: ARE YOU SERIOUS RIGHT NOW?!
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: See! THAT!
+
+Grim: That's what I'm talking about!
+
+Grim: Passion! Emotion! A little bit of hostility!
+
+Grim: You have no idea how refreshing this is.
+
+<<portrait PortraitHandler Erin neutral>>
+I don't think I've ever met anyone so enthusiastic about being yelled at.
+
+Could he even be considered 'anyone' though?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Anyway!
+
+Grim: When I received the notification about your friend's death, I thought it would be another routine collection.
+
+Grim: But then I took a look at the circumstances . . .
+
+Grim: And wouldn't you know it!
+
+Grim: Things got interesting.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: What do you mean?
+
+<<portrait PortraitHandler Grim happy>>
+Grim: Well, your friend didn't simply drop dead.
+
+Grim: Somebody killed her!
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+<<portrait PortraitHandler Erin shock>>
+Erin: What?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Murder! Meutre! Mord!
+
+Grim: Not exactly uncommon in my line of work, but here's the fun part.
+
+Grim: There are only three of you left in this house.
+
+Grim: And one of you is responsible!
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: WHAT?!
+
+<<portrait PortraitHandler Vika angry>>
+Vika: BULLSHIT!
+
+<<portrait PortraitHandler Grim shock>>
+Grim: Language!
+
+Grim: . . .
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: Actually, never mind. I'm off the clock in a few hours anyway.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: You said one of us killed her.
+
+Erin: Does that mean you know who did it?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Of course!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Then who?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Ah-ah-ah!
+
+Grim: Now, now. Don't go spoiling the fun!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: You see, I've been thinking.
+
+Grim: The company is always encouraging us to find new ways to improve our performance.
+
+Grim: Be proactive... Show initiative... 
+
+Grim: So I thought . . . why not make a little game out of this?
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: A GAME?!
+
+<<portrait PortraitHandler Grim happy>>
+Grim: Yes! A game!
+
+Grim: Something to break up the monotony of the workday!
+
+Grim: And I've even prepared a prize!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: If you win . . .
+
+Grim: I'll bring your friend back to life!
+
+<<portrait PortraitHandler Yvette shock>>
+<<portrait PortraitHandler Erin shock>>
+Yvette: . . .
+
+Yvette: You said you couldn't do that!
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: I said I couldn't do it for FREE.
+
+Grim: There's a difference!
+
+Grim: A very important difference, actually.
+
+Grim: You'd be surprised how much you can get away with if you know which forms to fill out!
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: . . .
+
+Erin: What's the game?
+
+<<portrait PortraitHandler Grim happy>>
+Grim: OHO!
+
+Grim: Straight to business! I like you!
+
+Grim: Alright, listen closely.
+
+Grim: Somewhere among you is the person responsible for Eva's untimely demise!
+
+Grim: Your task is to find that person!
+
+Grim: And once you've found them . . .
+
+Grim: KILL THEM!
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: . . .
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+<<portrait PortraitHandler Vika shock>>
+Vika: . . .
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: TADAAAA!
+
+Grim: One murderer apprehended, one victim resurrected!
+
+Grim: A perfectly balanced exchange!
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: WHAT IS WRONG WITH YOU?!
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: I don't think we have time to go through my entire performance review.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Wait.
+
+Erin: You're asking us to kill someone.
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: Correct!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: And if we do, you'll bring Eva back?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Provided you've killed the right person, yes!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: What if we're wrong?
+
+<<portrait PortraitHandler Grim happy>>
+Grim: Then you'll have killed an innocent person!
+
+Grim: Which is generally frowned upon.
+
+Grim: And Eva stays dead, of course.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: . . .
+
+Erin: That's horrible.
+
+<<portrait PortraitHandler Grim annoyed>>
+Grim: Well, I didn't say it was a NICE game!
+
+<<portrait PortraitHandler Vika angry>>
+Vika: WE'RE NOT DOING THAT!
+
+Vika: YOU CAN'T JUST TELL US TO MURDER EACH OTHER!
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Oh, I'm not telling you to do anything.
+
+Grim: I'm making you an offer.
+
+Grim: You're perfectly welcome to refuse.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: Then we're leaving!
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: By all means!
+
+Grim: Although, you should probably know that the offer expires at sunrise.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Sunrise?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Mhm!
+
+Grim: That's when my shift ends.
+
+Grim: Once I clock out, Eva's soul gets processed, the paperwork gets finalized, and that's that!
+
+Grim: Can't have an unresolved case sitting in my queue all weekend!
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: So . . .
+
+Erin: We have until morning to decide?
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: To find the culprit AND kill them!
+
+Grim: Do keep up!
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: This is insane . . .
+
+<<portrait PortraitHandler Grim neutralO>>
+Grim: Maybe to humans, but isn't that what makes it so exciting?
+
+Grim: Oh, I'm getting excited just thinking about it!
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: . . .
+
+He's really enjoying this.
+
+<<portrait PortraitHandler Grim neutral>>
+Grim: Well, I think that just about covers everything!
+
+Grim: Any questions? Concerns? Complaints?
+
+<<portrait PortraitHandler Vika angry>>
+Vika: YEAH! I'VE GOT A COMPLAINT!
+
+<<portrait PortraitHandler Grim happy>>
+Grim: Wonderful!
+
+<<portrait PortraitHandler Grim angry>>
+Grim: Please direct all complaints to management.
+<<exit PortraitHandler Grim right >>
+
+TO BE CONTINUED. 
 
 ===
