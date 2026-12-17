@@ -1,0 +1,125 @@
+﻿title: PhoneEnding
+---
+<<SetBg BackgroundManager Dining>>
+<<portrait PortraitHandler Erin annoyed>>
+It's Eva's phone. 
+
+I recognize it from the green case and wallpaper of her in front of the Eiffel Tower. 
+
+It's locked, but there's a text notification in the center. 
+
+It's from Yvette, all it says is
+
+"Are you actually going to tell her? Or are you just going to let her find out like everything else?"
+
+Before I could even process what was in front of me, a voice dragged me out of my head. 
+
+<<enter PortraitHandler Yvette left annoyed>>
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: What are you doing with Eva's phone?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: I was looking for something that might tell us what happened.
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Did you find anything?
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: Not much, just a text from you.
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: What? 
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: It's still on her lockscreen.
+
+Erin: Something about telling someone something...
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: You shouldn't be going through her messages. 
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: I didn't. It's locked.
+
+Yvette looks down at the phone in my hands.
+
+She just stares at it for a second, I can tell she wants to grab it. 
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Oh.
+
+Yvette: Right.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Who were you talking about?
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Nobody.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: Nobody?
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Erin, seriously. It's not important right now.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: Okay.
+
+. . .
+
+I look back down at the phone.
+
+It's a nice picture of Eva.
+
+She made us stop in front of the Eiffel Tower for almost an hour so she could get the right angle.
+
+Vika got me a crepe while we waited. 
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: Can I have that?
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: ?
+
+<<portrait PortraitHandler Yvette neutral>>
+Yvette: The phone.
+
+Yvette: We should probably keep her stuff together.
+
+If anyone were to know the password, it would be Yvette. 
+
+I know I should keep it close but
+
+It's not like there's much I can use it for.
+
+I hand the phone to her. 
+
+Yvette takes it, but doesn't leave.
+
+<<portrait PortraitHandler Yvette neutral>>
+She sighs. 
+
+Yvette: Look, whatever you read, don't worry about it.
+
+<<portrait PortraitHandler Erin neutral>>
+Erin: Okay.
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: I'm serious.
+
+Yvette: It wasn't anything personal.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: I didn't say it was? 
+
+<<portrait PortraitHandler Yvette shock>>
+Yvette: . . .
+
+<<portrait PortraitHandler Yvette annoyed>>
+Yvette: Right.
+
+<<SetBg BackgroundManager blank>>
+<<EnableReturn EndingReturn>>
+[ ENDING TWO — PHONE ] TO BE CONTINUED, PRESS Y TO RETURN TO EXPLORATION. 
+ 
+===

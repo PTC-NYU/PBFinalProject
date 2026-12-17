@@ -171,7 +171,9 @@ I look down at the camera to check that the footage saved.
 
 <<portrait PortraitHandler Eva happy>>
 Eva: You’ll record a segment tonight right? 
-Eva: Make sure to get some extra close ups during the ghost hunt but try not to look too terrified, I’m worried we’ll get a repeat of the last time one of us made a stupid face. 
+Eva: Make sure to get some extra close ups during the ghost hunt but try not to look too terrified!
+<<portrait PortraitHandler Eva annoyed>>
+Eva: I’m worried we’ll get a repeat of the last time one of us made a stupid face. 
 
 
 <<portrait PortraitHandler Yvette neutral>>
