@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 5f;
@@ -31,9 +33,25 @@ public class PlayerMovement : MonoBehaviour
 
         if (Keyboard.current.xKey.wasPressedThisFrame && canPickUp && !hasCamera)
         {
-            hasCamera = true;
-            Debug.Log("!!!");
-            Destroy(camera);
+            string itemName = camera.name;
+            string nextScene = " ";
+
+            if (itemName == "Camera")
+            {
+                nextScene = "CameraEnd";
+            }
+            else if (itemName == "Phone")
+            {
+                nextScene = "PhoneEnd";
+            }
+
+            if (nextScene != " ")
+            {
+                hasCamera = true;
+                Destroy(camera);
+                SceneManager.LoadScene(nextScene);
+            }
+            
         }
 
         if (Keyboard.current.xKey.wasPressedThisFrame && isTalking)
@@ -74,7 +92,7 @@ public class PlayerMovement : MonoBehaviour
 
         if (other.CompareTag("Stairs"))
         {
-            if (floorManager.currentScene == "FirstFloor")
+            if (floorManager.currentScene == "FirstFloor" || floorManager.currentScene == "FirstFloor2")
             {
                 floorManager.LoadSceneUpstairs();
             }

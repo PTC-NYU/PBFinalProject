@@ -94,6 +94,19 @@ public class VNCharacterPortrait : MonoBehaviour
         if (!useAnimation)
         {
             transform.SetAsLastSibling();
+            Color target;
+            if (isSpeaking)
+            {
+                target = Color.white;
+            }
+            else
+            {
+                target = Color.gray;
+            }
+            
+            float time = 1f - Mathf.Exp(-animationSpeed * Time.deltaTime);
+            characterImage.color = Color.Lerp(characterImage.color, target, time);
+            
             return;
         }
 

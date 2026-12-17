@@ -1,0 +1,98 @@
+﻿title: CameraEnding
+---
+<<SetBg BackgroundManager HallDown>>
+<<portrait PortraitHandler Erin annoyed>>
+
+My camera? 
+
+What's it doing here? 
+
+Didn't Yvette have it last? 
+
+I pick up the camera and attempt to turn it on. 
+
+I scroll through the recordings, lots with Eva's face on the thumbnail.
+Then a few with Yvette's, probably from her segment, and then 
+A black screen. 
+
+Well, at this point it'd be stupid not to click it. 
+
+<<SetBg BackgroundManager blank>>
+
+???: "—an't be serious!"
+???: "You can't just walk away!"
+
+???: "Maybe you should have thought about that before you—!"
+
+There's some sounds of shuffling. 
+
+???: "Let go of me!"
+
+More shuffling, then a crash. 
+
+???: "AH!"
+
+A brief moment of silence. 
+
+???: "Eva..?"
+
+???: "Hey, come on. Don't—"
+
+The recording ends there. 
+
+. . .
+
+I go back to the beginning of the video. 
+
+???: "—an't be serious!"
+
+There, right at the start, he video starts halfway through a word
+
+But the timestamp says zero.
+
+I glance at the file name.
+
+It's got an extra little suffix at the end.
+
+TRIM.
+
+Oh, Someone edited this.
+
+The camera has a built-in trimming feature. 
+
+It's pretty convenient when you don't feel like transferring data just to cut out a few seconds.
+
+I've used it before. 
+
+It's a little janky though, and sometimes when I try to delete something I end up starting a trim. 
+
+But, I usually just hit back to cancel the trim. 
+
+You'd have to be really careless to just blindly click through it. 
+
+Or in a hurry.
+
+<<SetBg BackgroundManager HallDown>>
+. . .
+
+I recognize the voices in the video easily. 
+
+I wish I didn't.
+
+<<sfx AudioManager knock>>
+A knock comes from the door.
+
+<<portrait PortraitHandler Erin annoyed>>
+Erin: . . .
+<<portrait PortraitHandler Erin neutral>>
+Erin: Come in.
+
+<<enter PortraitHandler Vika right neutral>>
+<<portrait PortraitHandler Vika neutral>>
+Vika: . . .
+
+Vika: We need to talk.
+<<SetBg BackgroundManager blank>>
+<<EnableReturn EndingReturn>>
+[ ENDING ONE — CAMERA ] TO BE CONTINUED, PRESS Y TO RETURN TO EXPLORATION. 
+===

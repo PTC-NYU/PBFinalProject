@@ -15,11 +15,26 @@ EditorBuildSettings:
     path: Assets/BZ/FirstFloor.unity
     guid: 5992ce3331e161d4d90c04881b93d62f
   - enabled: 1
+    path: Assets/BZ/FirstFloor2.unity
+    guid: 98b2ca16e8658ce41be9343a33772b8c
+  - enabled: 1
     path: Assets/BZ/Upstairs.unity
     guid: 2702e8bc140834945ab8c17ce532b648
   - enabled: 1
     path: Assets/PTC/PTCScenes/ErinRoom1.unity
     guid: 8a4358adb94a7624aaa78ba3c6161477
+  - enabled: 1
+    path: Assets/BZ/Upstairs2.unity
+    guid: cfe6728f9c8b7f74487556a125a11741
+  - enabled: 1
+    path: Assets/BZ/FirstFloor3.unity
+    guid: fe8bb3912e0c8e54993846e43fee7b95
+  - enabled: 1
+    path: Assets/PTC/PTCScenes/PhoneEnd.unity
+    guid: 0626e08d8deb1744eae1c8ee85330f1f
+  - enabled: 1
+    path: Assets/PTC/PTCScenes/CameraEnd.unity
+    guid: 51402a81ccf5e794c801e17536b89bb7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
